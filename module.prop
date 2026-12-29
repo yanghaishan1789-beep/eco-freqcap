@@ -1,0 +1,6 @@
+id=eco_freqcap_opt
+name=省电限频·优化版
+version=v1.8.2
+versionCode=182
+author=local
+description=v1.8.2：修复应用类频率控制器检测路径（com.*.freqcap为APK包，改查pm//data/app）、配置注释无效建议值、调速器缓存不随切换失效；含v1.8.1修正：修正v1.8封顶高于本机快照基线（1.7856/1.7472GHz）导致CPU限频不生效的问题，改用基线以下有效频点（大核1.6704GHz/超大核1.4976GHz/GPU646MHz），封顶不低于基线时日志警告；hispeed快照只在开机路径补录；守护热路径减少fork；检测到其他频率控制模块时日志提醒。含v1.8全部修复：快照去重、hispeed入快照、只压低不顶温控、热改配置生效、配置校验等。与原版eco_freqcap不可同时启用。
